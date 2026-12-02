@@ -5,6 +5,19 @@
 /* eslint-disable */
 module("twttr.txt");
 
+test("autoLinkWithJSON preserves input offsets across repeated renders", function() {
+  var text = "\uD83D\uDE00 @a #b $C";
+  var json = {
+    user_mentions: [{screen_name: "a", indices: [2, 4]}],
+    hashtags: [{text: "b", indices: [5, 7]}],
+    symbols: [{text: "C", indices: [8, 10]}]
+  };
+  var original = JSON.parse(JSON.stringify(json));
+  var html = twttr.txt.autoLinkWithJSON(text, json);
+  deepEqual(json, original);
+  equal(twttr.txt.autoLinkWithJSON(text, json), html);
+});
+
 test("twttr.txt.htmlEscape", function() {
   var tests = [
     ["&", "&amp;"],
