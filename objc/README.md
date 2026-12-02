@@ -69,13 +69,9 @@ indicates input text that is longer than the allowable maximum.
 * `(BOOL)isValid`: indicates if input text length corresponds to a valid
 result.
 
-* `(NSRange)displayTextRange`: An array of two unicode code point
-indices identifying the inclusive start and exclusive end of the
-displayable content of the Tweet.
+* `(NSRange)displayTextRange`: The location and length of the displayable content in UTF-16 code units, suitable for `substringWithRange:`.
 
-* `(NSRange)validDisplayTextRange`: An array of two unicode code point
-indices identifying the inclusive start and exclusive end of the valid
-content of the Tweet.
+* `(NSRange)validDisplayTextRange`: The location and length of the valid content in UTF-16 code units.
 
 ## Issues
 
