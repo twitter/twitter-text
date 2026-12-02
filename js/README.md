@@ -46,10 +46,11 @@ Previous versions of Twitter-Text provided different helper methods for Tweet va
 * **weightedLength:** Integer that indicates the weighted length calculated by the algorithm above.
 * **permillage:** Integer value corresponding to the ratio of consumed weighted length to the maximum weighted length.
 * **valid:** Boolean indicating whether it is a valid Tweet.
-* **dispayRangeStart:** Integer with start index on the Tweet string
-* **displayRangeEnd:** Integer with end index on the Tweet string (inclusive)
-* **validDisplayRangeStart:** Integer indicating the valid start index on the Tweet string
-* **validDisplayRangeEnd:** Integer indicating the valid end index on the Tweet string. This can be lesser than displayRangeEnd (inclusive).
+* **displayRangeStart**, **displayRangeEnd**: Inclusive start and end indices of the displayable text, in UTF-16 code units.
+* **validRangeStart**, **validRangeEnd**: Inclusive start and end indices of the valid text, in UTF-16 code units.
+
+For example, `parseTweet("A😀B")` returns a display range of 0 through 3. Use
+`text.slice(displayRangeStart, displayRangeEnd + 1)` to extract that range.
 
 ```js
 var tweet = "This is a test Tweet";

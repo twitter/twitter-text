@@ -54,9 +54,9 @@ This method takes a string as input and returns a results object that contains i
 
 * `public final boolean isValid`: indicates if input text length corresponds to a valid result.
 
-* `public final Range displayTextRange`: A pair of unicode code point indices identifying the inclusive start and exclusive end of the displayable content of the Tweet.
+* `public final Range displayTextRange`: The inclusive start and end of the displayable content, in UTF-16 code units.
 
-* `public final Range validDisplayTextRange`: A pair of unicode code point indices identifying the inclusive start and exclusive end of the valid content of the Tweet.
+* `public final Range validTextRange`: The inclusive start and end of the valid content, in UTF-16 code units.
 
 ## Tweet Length Examples
 

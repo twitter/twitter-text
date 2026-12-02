@@ -62,16 +62,11 @@ indicates input text that is longer than the allowable maximum.
 * `:valid`: indicates if input text length corresponds to a valid
 result.
 
-* `:display_range_start, :display_range_end`: An array of two unicode code point
-indices identifying the inclusive start and exclusive end of the
-displayable content of the Tweet. For more information, see
-the description of `display_text_range` here:
-[Tweet updates](https://developer.twitter.com/en/docs/tweets/tweet-updates)
+* `:display_range_start` and `:display_range_end`: Inclusive start and end indices of the displayable content, in Unicode code points.
 
-* `:valid_range_start, :valid_range_end`: An array of two unicode code point
-indices identifying the inclusive start and exclusive end of the valid
-content of the Tweet. For more information on the extended Tweet
-payload see [Tweet updates](https://developer.twitter.com/en/docs/tweets/tweet-updates)
+* `:valid_range_start` and `:valid_range_end`: Inclusive start and end indices of the valid content, in Unicode code points.
+
+For example, the display range of `"A😀B"` starts at 0 and ends at 2 in Ruby.
 
 ## Extraction Examples
 
