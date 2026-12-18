@@ -309,7 +309,7 @@ typedef NS_ENUM(NSInteger, TWUValidURLGroup) {
     @"analytics|amsterdam|amica|amfam|amex|americanfamily|americanexpress|alstom|alsace|ally|allstate|" \
     @"allfinanz|alipay|alibaba|alfaromeo|akdn|airtel|airforce|airbus|aigo|aig|agency|agakhan|africa|afl|" \
     @"afamilycompany|aetna|aero|aeg|adult|ads|adac|actor|active|aco|accountants|accountant|accenture|" \
-    @"academy|abudhabi|abogado|able|abc|abbvie|abbott|abb|abarth|aarp|aaa|onion" \
+    @"academy|abudhabi|abogado|able|abc|abbvie|abbott|abb|abarth|aarp|aaa|onion|amazon|kids|merck|music|spa|web" \
 @")(?=[^a-z0-9@+-]|$))"
 
 #define TWUValidCCTLD \

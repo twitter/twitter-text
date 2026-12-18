@@ -96,7 +96,7 @@ const validGTLD = regexSupplant(
       'ally|allstate|allfinanz|alipay|alibaba|alfaromeo|akdn|airtel|airforce|airbus|aigo|aig|agency|' +
       'agakhan|africa|afl|afamilycompany|aetna|aero|aeg|adult|ads|adac|actor|active|aco|accountants|' +
       'accountant|accenture|academy|abudhabi|abogado|able|abc|abbvie|abbott|abb|abarth|aarp|aaa|' +
-      'onion' +
+      'onion|amazon|kids|merck|music|spa|web' +
       ')(?=[^0-9a-zA-Z@+-]|$))'
   )
 );
