@@ -1272,7 +1272,13 @@ public final class TldLists {
       "abarth",
       "aarp",
       "aaa",
-      "onion"
+      "onion",
+      "amazon",
+      "kids",
+      "merck",
+      "music",
+      "spa",
+      "web"
   );
 
   public static final List<String> CTLDS = Arrays.asList(

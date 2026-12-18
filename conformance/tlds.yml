@@ -6298,3 +6298,27 @@ tests:
     text: https://twitter.onion
     expected:
     - https://twitter.onion
+  - description: amazon is a valid generic tld
+    text: https://twitter.amazon
+    expected:
+    - https://twitter.amazon
+  - description: kids is a valid generic tld
+    text: https://twitter.kids
+    expected:
+    - https://twitter.kids
+  - description: merck is a valid generic tld
+    text: https://twitter.merck
+    expected:
+    - https://twitter.merck
+  - description: music is a valid generic tld
+    text: https://twitter.music
+    expected:
+    - https://twitter.music
+  - description: spa is a valid generic tld
+    text: https://twitter.spa
+    expected:
+    - https://twitter.spa
+  - description: web is a valid generic tld
+    text: https://twitter.web
+    expected:
+    - https://twitter.web
